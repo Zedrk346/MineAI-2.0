@@ -4,6 +4,13 @@
 
 Le nom est **personnalisable** : bouton **Personnaliser (⚙)** → *Nom de ton IA*. Le titre, le menu, la voix (« Parler à *ton nom* ») et l'hologramme s'adaptent instantanément.
 
+## Une âme humaine & 24 compétences
+
+- **Barre de compétences** visible en haut de l'écran : Discussion, Assistant, Code, Débogage, Revue de code, Rédaction, Résumé, Professeur, Expliquer simplement, Traducteur, Recherche, Idées, Planification, Productivité, Débat, Philosophie, Bien-être, Cuisine, Voyage, Apprentissage, Finance, Messages, Sport, Histoires. Un clic sur une puce active le mode correspondant (également dans le menu → *Compétence*).
+- **« Une âme humaine »** (activée par défaut dans *Personnaliser*) : l'assistant parle comme une personne, tutuie, réagit avec empathie et humour, pose des questions pour prolonger la conversation, sans jamais se présenter comme un robot.
+- **Tempérament** au choix : Chaleureuse & à l'écoute, Amie spontanée, Majordome élégant, Coach bienveillant, Âme calme & profonde, Spirituelle & légère, Claire & posée, ou Libre (définis ses traits toi-même). Un curseur **Chaleur / présence** règle le ton.
+- **Mémoire personnelle** : retient automatiquement ton prénom, ta ville, tes goûts et ton activité si tu le souhaites, modifiable et effaçable dans *Personnaliser*.
+
 ## Fonctionnalités
 
 - **Réponses rapides** : salutations, heure/date, calculs, météo, localisation et identité sont calculés localement sans attendre de modèle. Le streaming affiche les réponses mot à mot dès le premier jeton.
